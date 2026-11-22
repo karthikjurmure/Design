@@ -1,11 +1,6 @@
 
 #include <bits/stdc++.h>
 using namespace std;
-
-// ==========================================
-// 1. SONG CLASS
-// ==========================================
-
 class Song {
 private:
     int songId;
